@@ -1,0 +1,33 @@
+.container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--bg-primary);
+    overflow: hidden;
+}
+
+.leftPanel {
+    width: 400px;
+    /* Initial width */
+    min-width: 300px;
+    max-width: 600px;
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.divider {
+    width: 1px;
+    background-color: var(--border-color);
+    cursor: col-resize;
+    /* In future we can make this draggable */
+    display: none;
+    /* Hidden for now since we use border-right on leftPanel */
+}
+
+.rightPanel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-secondary);
+}
