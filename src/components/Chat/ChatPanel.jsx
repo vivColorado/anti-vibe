@@ -11,15 +11,15 @@ const ChatPanel = () => {
 
             <div className={styles.messages}>
                 <div className={styles.welcomeMessage}>
-                    <h1>What can I help you build?</h1>
-                    <p>I can help you create web apps, components, and more.</p>
+                    <h1>我能帮你构建什么？</h1>
+                    <p>我可以帮你创建 Web 应用、组件等等。</p>
                 </div>
             </div>
 
             <div className={styles.inputArea}>
                 <div className={styles.inputContainer}>
                     <textarea
-                        placeholder="Ask a follow-up..."
+                        placeholder="输入后续问题..."
                         className={styles.input}
                         rows={1}
                     />

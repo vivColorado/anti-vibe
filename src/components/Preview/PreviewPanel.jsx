@@ -12,13 +12,13 @@ const PreviewPanel = () => {
                         className={`${styles.tab} ${activeTab === 'preview' ? styles.activeTab : ''}`}
                         onClick={() => setActiveTab('preview')}
                     >
-                        Preview
+                        预览
                     </button>
                     <button
                         className={`${styles.tab} ${activeTab === 'code' ? styles.activeTab : ''}`}
                         onClick={() => setActiveTab('code')}
                     >
-                        Code
+                        代码
                     </button>
                 </div>
                 <div className={styles.actions}>
@@ -33,13 +33,13 @@ const PreviewPanel = () => {
                     <div className={styles.previewContainer}>
                         <div className={styles.placeholder}>
                             <div className={styles.placeholderIcon}>⚛️</div>
-                            <h3>Your project preview will appear here</h3>
-                            <p>Start chatting to generate code.</p>
+                            <h3>你的项目预览将显示在这里</h3>
+                            <p>开始对话以生成代码。</p>
                         </div>
                     </div>
                 ) : (
                     <div className={styles.codeContainer}>
-                        <pre><code>// Code will appear here</code></pre>
+                        <pre><code>// 代码将显示在这里</code></pre>
                     </div>
                 )}
             </div>
