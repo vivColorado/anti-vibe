@@ -31,11 +31,12 @@ const PreviewPanel = () => {
             <div className={styles.content}>
                 {activeTab === 'preview' ? (
                     <div className={styles.previewContainer}>
-                        <div className={styles.placeholder}>
-                            <div className={styles.placeholderIcon}>⚛️</div>
-                            <h3>你的项目预览将显示在这里</h3>
-                            <p>开始对话以生成代码。</p>
-                        </div>
+                        <iframe
+                            src="http://localhost:8080"
+                            title="Sandbox Preview"
+                            className={styles.iframe}
+                            style={{ width: '100%', height: '100%', border: 'none' }}
+                        />
                     </div>
                 ) : (
                     <div className={styles.codeContainer}>
